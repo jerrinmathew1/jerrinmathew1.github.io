@@ -26,3 +26,15 @@
 @media(max-width:900px){.checks-grid,.paths-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.checks-grid,.paths-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.slide-offer,.check-card{transition:none}.check-card:hover{transform:none}}
+
+/* cohesion-2027-01 */
+.eyebrow{color:var(--teal-dark)}
+.band--ink .eyebrow,#background .eyebrow,#contact .eyebrow,#careers .eyebrow{color:var(--bronze-light)}
+[data-cat] .intro .eyebrow{color:color-mix(in srgb,var(--cat) 80%,#000)}
+#expect,#why,#roadmap{background:linear-gradient(180deg,var(--paper-warm) 0%,var(--paper) 100%)}
+#focus,#latest,#approach{background:var(--paper)}
+.step-more{color:var(--teal-dark);text-decoration-color:color-mix(in srgb,var(--teal) 45%,transparent)}
+a.step:hover .step-more,.step-more:hover{color:var(--teal)}
+.more-link{text-decoration-color:var(--teal)}
+.card p strong{color:color-mix(in srgb,var(--cat,var(--navy)) 78%,#000);font-weight:600}
+.certs--light h3{color:var(--ink)}
